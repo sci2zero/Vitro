@@ -6,7 +6,17 @@ default:terms_of_use_dg
     a   <java:edu.cornell.mannlib.vitro.webapp.utils.dataGetter.FixedHTMLDataGetter> ;
     <http://vitro.mannlib.cornell.edu/ontologies/display/1.1#htmlValue>
         """
-	    <p>Terms of use should be here</p>		
+        <h2>Terms of Use</h2>
+        <div class=\"pageGroupBody\" id=\"termsOfUseText\"><p>These terms apply when you browse records on the PT Research Portal or download information in RDF, PDF, CSV or XLS format.</p>
+
+        <h3>Using and sharing information</h3>
+        <p>When reusing information from the Portal, follow any licence or reuse conditions specified for the material by its original source. When citing or sharing a record, please include a link to the Portal record and identify the original source where available. A publication or other work linked from a record may have its own licence.</p>
+
+        <h3>Personal data</h3>
+        <p>Records may contain professional information about identifiable people, such as their affiliations, publications and project roles. If you download, combine or share this information, use it in accordance with applicable data protection law. Privacy settings may limit the information shown on the Portal and included in downloads.</p>
+
+        <h3>Accuracy and corrections</h3>
+        <p>The Portal brings together records from contributing sources and checks them for quality. Records may still be incomplete or change as their sources are updated. If a detail is important to your use of a record, please verify it against the original source. If you find an error in the source record, please request a correction through that source. If the source is correct but the Portal shows a different value or links the wrong records, report the issue to the Portal team and include the record URL.</p></div>
         """@en-CA ;
         <http://vitro.mannlib.cornell.edu/ontologies/display/1.1#saveToVar>
                 "termsOfUse" .
@@ -15,6 +25,6 @@ default:terms_of_use
     <http://vitro.mannlib.cornell.edu/ontologies/display/1.1#hasDataGetter>
         default:terms_of_use_dg ;
     <http://vitro.mannlib.cornell.edu/ontologies/display/1.1#title>
-        "Terms of use"@en-CA ;
+        "Terms of Use"@en-CA ;
     <http://vitro.mannlib.cornell.edu/ontologies/display/1.1#urlMapping>
         "/termsOfUse" .
